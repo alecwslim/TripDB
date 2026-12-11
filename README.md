@@ -34,7 +34,7 @@ python -m pip install -r requirements.txt
 copy .env.example .env
 ```
 
-Keep the virtual environment active whenever you run the Python commands below. Install from `requirements.txt`. The separate `requirements-lock.txt` file records the package versions from the original verified environment.
+Keep the virtual environment active whenever you run the Python commands below. Install from `requirements.txt`.
 
 ## 2. Create the MySQL database and account
 
