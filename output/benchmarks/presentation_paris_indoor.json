@@ -1,0 +1,41 @@
+{
+  "query": "Which five indoor attractions are closest to central Paris?",
+  "query_sql": "SELECT a.name AS attraction, da.distance_km, a.estimated_visit_minutes\nFROM contains AS da\nJOIN attractions AS a ON a.attraction_id = da.attraction_id\nWHERE da.destination_id = (\n    SELECT destination_id\n    FROM destinations\n    WHERE country_code = 'FR' AND name = 'Paris'\n    ORDER BY population DESC, destination_id\n    LIMIT 1\n)\n  AND a.environment = 'indoor'\nORDER BY da.distance_km, da.attraction_id\nLIMIT 5",
+  "results": [
+    {
+      "attraction": "Trésor de Notre-Dame",
+      "distance_km": "0.126",
+      "estimated_visit_minutes": 120
+    },
+    {
+      "attraction": "Studio Galande",
+      "distance_km": "0.233",
+      "estimated_visit_minutes": 60
+    },
+    {
+      "attraction": "Théâtre de la Huchette",
+      "distance_km": "0.256",
+      "estimated_visit_minutes": 60
+    },
+    {
+      "attraction": "Espace Saint-Michel",
+      "distance_km": "0.332",
+      "estimated_visit_minutes": 60
+    },
+    {
+      "attraction": "Conciergerie",
+      "distance_km": "0.348",
+      "estimated_visit_minutes": 120
+    }
+  ],
+  "identical_rows": true,
+  "client_repetitions": 7,
+  "before": {
+    "plan": "-> Limit: 5 row(s)  (cost=1045 rows=5) (actual time=0.702..0.758 rows=5 loops=1)\n    -> Nested loop inner join  (cost=1045 rows=232) (actual time=0.702..0.757 rows=5 loops=1)\n        -> Sort: da.distance_km, da.attraction_id  (cost=233 rows=2319) (actual time=0.69..0.691 rows=55 loops=1)\n            -> Index lookup on da using PRIMARY (destination_id = (select #2))  (cost=233 rows=2319) (actual time=0.0258..0.359 rows=2319 loops=1)\n        -> Filter: (a.environment = 'indoor')  (cost=0.25 rows=0.1) (actual time=0.00113..0.00114 rows=0.0909 loops=55)\n            -> Single-row index lookup on a using PRIMARY (attraction_id = da.attraction_id)  (cost=0.25 rows=1) (actual time=971e-6..990e-6 rows=1 loops=55)\n",
+    "median_client_ms": 0.466
+  },
+  "after": {
+    "plan": "-> Limit: 5 row(s)  (cost=1045 rows=5) (actual time=0.0188..0.0456 rows=5 loops=1)\n    -> Nested loop inner join  (cost=1045 rows=232) (actual time=0.0187..0.0453 rows=5 loops=1)\n        -> Covering index lookup on da using presentation_nearby_distance (destination_id = (select #2))  (cost=233 rows=2319) (actual time=0.0119..0.0135 rows=55 loops=1)\n        -> Filter: (a.environment = 'indoor')  (cost=0.25 rows=0.1) (actual time=522e-6..525e-6 rows=0.0909 loops=55)\n            -> Single-row index lookup on a using PRIMARY (attraction_id = da.attraction_id)  (cost=0.25 rows=1) (actual time=424e-6..436e-6 rows=1 loops=55)\n",
+    "median_client_ms": 0.099
+  }
+}

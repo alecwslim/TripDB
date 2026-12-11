@@ -1,0 +1,142 @@
+[
+  {
+    "destination_id": 32359,
+    "geonames_id": 5368361,
+    "name": "Los Angeles",
+    "country_code": "US",
+    "population": 3820914
+  },
+  {
+    "destination_id": 31783,
+    "geonames_id": 5128581,
+    "name": "New York City",
+    "country_code": "US",
+    "population": 8804190
+  },
+  {
+    "destination_id": 32477,
+    "geonames_id": 5391959,
+    "name": "San Francisco",
+    "country_code": "US",
+    "population": 827526
+  },
+  {
+    "destination_id": 31031,
+    "geonames_id": 4887398,
+    "name": "Chicago",
+    "country_code": "US",
+    "population": 2664452
+  },
+  {
+    "destination_id": 32879,
+    "geonames_id": 5809844,
+    "name": "Seattle",
+    "country_code": "US",
+    "population": 780995
+  },
+  {
+    "destination_id": 12224,
+    "geonames_id": 2643743,
+    "name": "London",
+    "country_code": "GB",
+    "population": 8961989
+  },
+  {
+    "destination_id": 11369,
+    "geonames_id": 2988507,
+    "name": "Paris",
+    "country_code": "FR",
+    "population": 2138551
+  },
+  {
+    "destination_id": 9176,
+    "geonames_id": 2950159,
+    "name": "Berlin",
+    "country_code": "DE",
+    "population": 3426354
+  },
+  {
+    "destination_id": 18771,
+    "geonames_id": 3169070,
+    "name": "Rome",
+    "country_code": "IT",
+    "population": 2318895
+  },
+  {
+    "destination_id": 10529,
+    "geonames_id": 3117735,
+    "name": "Madrid",
+    "country_code": "ES",
+    "population": 3255944
+  },
+  {
+    "destination_id": 19395,
+    "geonames_id": 1850147,
+    "name": "Tokyo",
+    "country_code": "JP",
+    "population": 9733276
+  },
+  {
+    "destination_id": 27374,
+    "geonames_id": 1880252,
+    "name": "Singapore",
+    "country_code": "SG",
+    "population": 5638700
+  },
+  {
+    "destination_id": 751,
+    "geonames_id": 2147714,
+    "name": "Sydney",
+    "country_code": "AU",
+    "population": 5638830
+  },
+  {
+    "destination_id": 808,
+    "geonames_id": 2158177,
+    "name": "Melbourne",
+    "country_code": "AU",
+    "population": 5435590
+  },
+  {
+    "destination_id": 4533,
+    "geonames_id": 6173331,
+    "name": "Vancouver",
+    "country_code": "CA",
+    "population": 662248
+  },
+  {
+    "destination_id": 4526,
+    "geonames_id": 6167865,
+    "name": "Toronto",
+    "country_code": "CA",
+    "population": 2794356
+  },
+  {
+    "destination_id": 22349,
+    "geonames_id": 3530597,
+    "name": "Mexico City",
+    "country_code": "MX",
+    "population": 12294193
+  },
+  {
+    "destination_id": 28036,
+    "geonames_id": 1609350,
+    "name": "Bangkok",
+    "country_code": "TH",
+    "population": 5104476
+  },
+  {
+    "destination_id": 13,
+    "geonames_id": 292223,
+    "name": "Dubai",
+    "country_code": "AE",
+    "population": 3790000
+  },
+  {
+    "destination_id": 34092,
+    "geonames_id": 3369157,
+    "name": "Cape Town",
+    "country_code": "ZA",
+    "population": 4772846
+  }
+]

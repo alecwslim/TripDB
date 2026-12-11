@@ -1,0 +1,12 @@
+.venv/
+.env
+.local/
+__pycache__/
+.pytest_cache/
+*.pyc
+tests/artifacts/
+tmp/
+.DS_Store
+.env.*
+!.env.example
+*.log
