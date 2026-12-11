@@ -172,6 +172,6 @@ The travel queries consider interest categories, approximate settings, visit dur
 
 ## Attribution
 
-- [GeoNames](https://www.geonames.org/export/) and [download layout](https://download.geonames.org/export/dump/), CC BY.
-- [Geoapify Places](https://apidocs.geoapify.com/docs/places/) and [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
-- [Open-Meteo Historical Weather](https://open-meteo.com/en/docs/historical-weather-api) and [Copernicus ERA5](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels).
+- [GeoNames](https://www.geonames.org/export/)
+- [Geoapify Places](https://apidocs.geoapify.com/docs/places/)
+- [Open-Meteo Historical Weather](https://open-meteo.com/en/docs/historical-weather-api)
